@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="maths">
+        <input name="n1" />
+        <input name="n2" />
+        <h1 id="res" ></h1>
+   </form>
+   <button onclick="addition()">Add</button>
+<script>
+    function addition(){
+        var formdata=document.forms["maths"]
+        var x= parseInt(formdata["n1"].value)
+        var y=parseInt(formdata["n2"].value)
+        var h1tag=document.getElementById("res")
+       h1tag.innerHTML=(x+y)
+
+    }
+</script>
+
+</body>
+</html>

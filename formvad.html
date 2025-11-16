@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .errmsg{
+               
+               color: green;
+
+        }
+    </style>
+</head>
+<body align="center">
+    <form name="f1"  id="form1">
+        <table align="center">
+        <tr><td><input type="text" placeholder="Enter name" id="iname"  /></td>
+        <td><span class="errmsg" id="errname"></span></td>
+        <tr><td><input type="text" placeholder="Enter emailid" id="iemail"  /></td>
+           <td><span class="errmsg" id="erremail"></span></td>
+        <tr><td><input type="text" placeholder="Enter mobile" id="imobile"  /></td>
+           <td><span class="errmsg" id="errphone"></span></td>
+        <tr><td colspan="2"><button type="submit"> Confirm</button></td>
+
+        </table>
+    </form>
+    
+    <script>
+            
+           
+            document.getElementById("form1").addEventListener('submit',(e)=>{
+               e.preventDefault();
+                let name=document.getElementById("iname").value.trim()
+                console.log("name:"+name)
+                let em=document.getElementById("iemail").value.trim()
+                console.log("email:"+em)
+                 let phone=document.getElementById("imobile").value.trim()
+                console.log("Phone:"+phone)
+                
+                let epattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+                if(name.length==0){
+                    document.getElementById("errname").innerHTML="enter the name"
+                }
+                else
+                    document.getElementById("errname").innerHTML=""
+
+
+                if(em.length==0){
+                    document.getElementById("erremail").innerHTML="enter the email"
+                }
+                else
+                    if(!epattern.test(em))
+                        document.getElementById("erremail").innerHTML="Invalid Email"
+                    else
+                        document.getElementById("erremail").innerHTML=""
+                if(phone.length==0){
+                    document.getElementById("errphone").innerHTML="enter the phone no"
+                }
+                else if(phone.length<10){
+                    document.getElementById("errphone").innerHTML="enter the min 10 characters"
+                }
+                else
+                    document.getElementById("errphone").innerHTML=""     
+              
+            })
+
+            //funtion 
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    </head>
+  <body>
+      <h1 class="title">Hello World! </h1>
+      <dt> Embed Media </dt>
+      <dd> here we embed media files</dd>
+    <ol>
+     <li> <img src="../images/opensky.jpg" widht="500px" height="300px"> </li>
+      <br>
+     <li></li> <img src="../air.jpg" widht="500px" height="300px"> </li>
+      <br>
+     <li></li> <video src="../videos/plant2s.mp4"  alt=" Video not loaded" controls  widht="300px" height="300px"> </video></li>
+     <li></li> <audio src="../audio/wind2.mp3" controls> audio not loaded</audio>    </li>
+      </ol>
+
+      <script>
+        var name="Pranay";
+        var emp=4000068;
+        var email="pranayanath.a@suh.edu.in";
+
+       document.writeln( emp);
+     document.writeln( email);   
+       document.writeln("<h1>"+ name + "</h1>");
+
+       var facultyObj={
+        name:"pranay",
+        empid:4000068,
+        email:"pranay@suh.edu.in"
+       }
+       document.writeln(facultyObj.empid)
+
+       var arr1=[10,30,20];
+       document.writeln(arr1[0])
+
+       var arrObj=[
+        { name:"pranay",
+        empid:4000068,
+        email:"pranay@suh.edu.in"
+
+        },
+        {
+         name:"ram",
+        empid:4000045,
+        email:"ram@suh.edu.in"
+        }
+       ]
+        document.writeln(arrObj[1].email)
+      </script>
+    </body> 
+</html>

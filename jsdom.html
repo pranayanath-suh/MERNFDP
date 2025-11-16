@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .one{
+            color: red;
+            border: 4px  solid green;
+            
+        }
+    </style>
+</head>
+<body>
+    <h1 id="demo" class="one"></h1>
+
+    <div id="example"></div>
+
+
+
+    <img id="imgex" width="400px" height="400px">
+    <button onclick="changeImage('../images/opensky.jpg')" > java</button>
+
+
+<script>
+    var h1tag=document.getElementById("demo")
+    h1tag.innerHTML="HI how r u doing"
+   // h1tag.setAttribute("class","one")
+    console.log(h1tag)
+
+
+
+    var divtag=document.getElementById("example")
+
+    divtag.innerHTML="welcome"
+    divtag.setAttribute("style","border:2px solid red;background:yellow ")
+
+
+    function changeImage(imagepath){
+        document.getElementById("imgex").setAttribute("src",imagepath)
+    }
+
+</script>
+    
+</body>
+</html>
